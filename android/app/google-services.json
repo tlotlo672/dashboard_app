@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "441527090966",
+    "firebase_url": "https://shoapp-4c678-default-rtdb.firebaseio.com",
+    "project_id": "shoapp-4c678",
+    "storage_bucket": "shoapp-4c678.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441527090966:android:38aca8824f29ed84f6da37",
+        "android_client_info": {
+          "package_name": "com.example.dashboard_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "441527090966-t27ck9k64l887dv5undutpi5p37hlqps.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIWMpgp8pu_1ZmtqUYAAM4C7GxdZWm9zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "441527090966-t27ck9k64l887dv5undutpi5p37hlqps.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "441527090966-vpt9moglevme0rhc2e24um6684jgjmcq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shoapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441527090966:android:3bf3fc67efa6be0ff6da37",
+        "android_client_info": {
+          "package_name": "com.vl.shoapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "441527090966-t27ck9k64l887dv5undutpi5p37hlqps.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIWMpgp8pu_1ZmtqUYAAM4C7GxdZWm9zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "441527090966-t27ck9k64l887dv5undutpi5p37hlqps.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "441527090966-vpt9moglevme0rhc2e24um6684jgjmcq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shoapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

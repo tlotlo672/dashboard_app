@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441527090966",
+    "project_id": "shoapp-4c678",
+    "storage_bucket": "shoapp-4c678.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441527090966:android:3bf3fc67efa6be0ff6da37",
+        "android_client_info": {
+          "package_name": "com.vl.shoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIWMpgp8pu_1ZmtqUYAAM4C7GxdZWm9zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
